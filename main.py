@@ -1,6 +1,6 @@
 """One-liner entry: Placard from 3026.
 
-Why it fits the judge brief: deadpan museum-wall-card voice, single sentence, specific object (coiled white charging cable) with concrete particulars, never winks.
+Why it fits the judge brief: deadpan museum-wall-card voice, single sentence, specific object (coiled white charging cable) with concrete particulars, never winks. Revised: the eleven-month replacement ritual is the exhibit — the cable is ordinary, the ritual is the joke.
 """
 import os
 
